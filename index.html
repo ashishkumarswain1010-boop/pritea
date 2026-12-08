@@ -900,7 +900,7 @@
             if (!s || !o || !/^\d{10}$/.test(m) || !a) { toast("Fill all details, 10-digit mobile"); return }
             var tot = 0, L = ids.map(function (id) { var p = P[id - 1], q = cart[id]; tot += p.p * q; return "• " + p.n + " (" + p.k + ") x " + q + " = " + money(p.p * q) }).join("\n");
             var msg = "*New Pritea Wholesale Order*\n\n" + L + "\n\nSubtotal: " + money(tot) + "\nDelivery: FREE\n\nShop: " + s + "\nName: " + o + "\nMobile: " + m + "\nCity: " + $("#city").value + "\nAddress: " + a;
-            window.open("https://wa.me/919999999999?text=" + encodeURIComponent(msg), "_blank");
+            window.location.href = "https://wa.me/919124922672?text=" + encodeURIComponent(msg);
         }
         render(); drawCart();
     </script>
